@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489393708239",
+    "project_id": "q-vault-84520",
+    "storage_bucket": "q-vault-84520.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489393708239:android:c91ec92b93f2b3894d2bba",
+        "android_client_info": {
+          "package_name": "com.example.q_vault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJPWLphHN_FH2xDLRZC0rgOPxYIMtxTKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
