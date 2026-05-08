@@ -25,7 +25,7 @@ final List<OnBoardingPageModel> onboardingPages = [
     titleAr: "الأجهزة الذكية",
     titleEn: "Smart Hardware",
     descAr: "جهاز منفصل لحفظ مفتاح التشفير بأمان يحمي البيانات حتى لو سُرق الهارد",
-    descEn: "A separate device to securely store the encryption key Protects data even if the hard drive is stolen",
+    descEn: "A separate services to securely store the encryption key Protects data even if the hard drive is stolen",
   ),
 
   // الصفحة الرابعة: Mobile App
